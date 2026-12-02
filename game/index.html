@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONTERRACE — Terraced Garden in the Mist</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="game-title">MOONTERRACE</div>
+      <div id="game-sub">terraced garden in the mist</div>
+    </div>
+    <div id="calendar" title="MOONPHASE season calendar: 4 seasons, 7 days each">
+      <div id="season-strip"></div>
+      <div id="calendar-line">
+        <span id="day-label">Day 1 / 28</span>
+        <span id="moon-label">New Moon</span>
+        <span id="weather-label">Clear</span>
+      </div>
+    </div>
+    <div id="stats">
+      <div class="stat"><span class="stat-label">Coins</span><span id="coins">40</span></div>
+      <div class="stat"><span class="stat-label">Orders done</span><span id="orders-done">0 / 12</span></div>
+      <div class="stat"><span class="stat-label">Festival goal</span><span id="festival">500 coins</span></div>
+    </div>
+  </header>
+
+  <main id="middle">
+    <aside id="left-panel">
+      <h2>Seed Pouch</h2>
+      <div id="seed-list"></div>
+      <div id="seed-hint">Click a seed, then a tilled bed to plant it. Seeds cost coins.</div>
+      <h2>Harvest Basket</h2>
+      <div id="harvest-list"></div>
+      <div id="basket-note">Ripe crops go here. Fill orders from the board to earn coins.</div>
+    </aside>
+
+    <section id="garden-wrap">
+      <canvas id="garden" width="700" height="560"></canvas>
+      <div id="toast"></div>
+    </section>
+
+    <aside id="right-panel">
+      <h2>Market Orders</h2>
+      <div id="order-list"></div>
+      <h2>Field Notes</h2>
+      <div id="notes-list"></div>
+    </aside>
+  </main>
+
+  <footer id="toolbar">
+    <div id="tools"></div>
+    <div id="toolbar-right">
+      <button id="end-day" title="End the day: crops grow, weather rolls, pests may come">End Day (Space)</button>
+      <button id="help-btn" title="How to play">?</button>
+    </div>
+  </footer>
+</div>
+
+<div id="overlay" class="hidden">
+  <div id="overlay-card">
+    <h2 id="overlay-title"></h2>
+    <div id="overlay-body"></div>
+    <button id="overlay-close">Continue</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
